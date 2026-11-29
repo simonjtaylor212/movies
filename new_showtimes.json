@@ -911558,5 +911558,70 @@
     "projection_type": "Movie",
     "movie_title_language": "ES",
     "date_added": "2026-11-29 02:52:49"
+  },
+  {
+    "cinema": "mk2 Cinesur El Ingenio",
+    "date": "2026-12-01",
+    "movie": "Los juegos del hambre: Amanecer en la cosecha",
+    "format": "2D",
+    "language": "Original con subtítulos (VOSE)",
+    "original_language": "English",
+    "time": "20:25",
+    "booking_url": "https://cine.entradas.com/cine/velez-malaga/cinesur-el-ingenio/evento/126994/los-juegos-del-hambre-amanecer-en-la-cosecha?mode=widget&change=0&ref=750&forceproxy=1",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-11-29 20:57:30"
+  },
+  {
+    "cinema": "mk2 Cinesur El Ingenio",
+    "date": "2026-12-02",
+    "movie": "Hechizo: Bienvenidos a Hexe",
+    "format": "2D",
+    "language": "Original con subtítulos (VOSE)",
+    "original_language": "English",
+    "time": "17:00",
+    "booking_url": "https://cine.entradas.com/cine/velez-malaga/cinesur-el-ingenio/evento/127022/hechizo-bienvenidos-a-hexe?mode=widget&change=0&ref=750&forceproxy=1",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-11-29 20:57:30"
+  },
+  {
+    "cinema": "mk2 Cinesur El Ingenio",
+    "date": "2026-12-02",
+    "movie": "Los juegos del hambre: Amanecer en la cosecha",
+    "format": "2D",
+    "language": "Original con subtítulos (VOSE)",
+    "original_language": "English",
+    "time": "20:25",
+    "booking_url": "https://cine.entradas.com/cine/velez-malaga/cinesur-el-ingenio/evento/127015/los-juegos-del-hambre-amanecer-en-la-cosecha?mode=widget&change=0&ref=750&forceproxy=1",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-11-29 20:57:30"
+  },
+  {
+    "cinema": "mk2 Cinesur El Ingenio",
+    "date": "2026-12-03",
+    "movie": "Hechizo: Bienvenidos a Hexe",
+    "format": "2D",
+    "language": "Original con subtítulos (VOSE)",
+    "original_language": "English",
+    "time": "17:00",
+    "booking_url": "https://cine.entradas.com/cine/velez-malaga/cinesur-el-ingenio/evento/127049/hechizo-bienvenidos-a-hexe?mode=widget&change=0&ref=750&forceproxy=1",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-11-29 20:57:30"
+  },
+  {
+    "cinema": "mk2 Cinesur El Ingenio",
+    "date": "2026-12-03",
+    "movie": "Los juegos del hambre: Amanecer en la cosecha",
+    "format": "2D",
+    "language": "Original con subtítulos (VOSE)",
+    "original_language": "English",
+    "time": "20:25",
+    "booking_url": "https://cine.entradas.com/cine/velez-malaga/cinesur-el-ingenio/evento/127042/los-juegos-del-hambre-amanecer-en-la-cosecha?mode=widget&change=0&ref=750&forceproxy=1",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-11-29 20:57:30"
   }
 ]
