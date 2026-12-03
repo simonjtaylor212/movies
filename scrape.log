@@ -1,4 +1,4 @@
-Starting Scraper - Local time is 2026-12-01 06:31:36 CET
+Starting Scraper - Local time is 2026-12-03 02:38:04 CET
 Scraping Cine Yelmo...
   Fetching Yelmo malaga...
 Yelmo malaga returned status code 403
@@ -10,42 +10,40 @@ Yelmo scraped: found 0 VOSE sessions.
 Warning: yelmo scraper returned 0 showings. Using fallback data.
 Recovered 278 yelmo showings from previous run.
 Scraping Cine Albéniz...
-Albéniz returned status code 404 for 2026-12-01
-Albéniz returned status code 404 for 2026-12-02
 Albéniz returned status code 404 for 2026-12-03
 Albéniz returned status code 404 for 2026-12-04
 Albéniz returned status code 404 for 2026-12-05
+Albéniz returned status code 404 for 2026-12-06
+Albéniz returned status code 404 for 2026-12-07
 Stopping Cine Albéniz scrape after 5 consecutive empty days.
 Cine Albéniz scraped: found 0 VOSE sessions.
 Warning: albeniz scraper returned 0 showings. Using fallback data.
 Recovered 0 albeniz showings from previous run.
 Scraping Kinépolis Granada & Nevada...
-Kinépolis Granada & Nevada: Scraped 212 VOSE sessions.
+Kinépolis Granada & Nevada: Scraped 446 VOSE sessions.
 Scraping Cines Renoir...
-Cines Renoir: Scraped 526 VOSE sessions.
+Cines Renoir: Scraped 501 VOSE sessions.
 Scraping Cines Golem...
-Cines Golem Madrid: Scraped 19 VOSE sessions.
+Cines Golem Madrid: Scraped 70 VOSE sessions.
 Scraping Cinesa (Madrid & Barcelona)...
-Attempting Cinesa auth token extraction via Playwright...
-Error: Could not retrieve Cinesa authentication token.
-Warning: cinesa scraper returned 0 showings. Using fallback data.
-Recovered 1158 cinesa showings from previous run.
+Cinesa: Found 41 business dates with showtimes: ['2026-12-03', '2026-12-04', '2026-12-05', '2026-12-06', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13', '2026-12-14', '2026-12-15', '2026-12-17', '2026-12-18', '2026-12-19', '2026-12-20', '2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27', '2026-12-28', '2026-12-29', '2026-12-30', '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04', '2027-01-05', '2027-01-06', '2027-01-07', '2027-01-21', '2027-02-23', '2027-03-18', '2027-04-22', '2027-05-05', '2027-05-25', '2027-06-17']
+Cinesa (Madrid & Barcelona): Scraped 1619 VOSE sessions.
 Scraping Ocine Serrallo...
 Ocine Serrallo: Scraped 2 sessions.
 Scraping mk2 Cinesur...
-  mk2 Cinesur Miramar: found 58 sessions.
-  mk2 Cinesur El Ingenio: found 30 sessions.
+  mk2 Cinesur Miramar: found 106 sessions.
+  mk2 Cinesur El Ingenio: found 48 sessions.
   mk2 Cinesur Málaga Nostrum: found 27 sessions.
-mk2 Cinesur scraped: found 115 VOSE sessions.
-original language not found for 14 movies in Cinesa chain
+mk2 Cinesur scraped: found 181 VOSE sessions.
+original language not found for 15 movies in Cinesa chain
 original language not found for 6 movies in Cinesur chain
-original language not found for 1 movies in Golem chain
+original language not found for 2 movies in Golem chain
 Updated movie_title_translations.json
-Successfully generated api/v1/showtimes.json with 2184 listings.
-Appended 379 new showings to new_showtimes.json
+Successfully generated api/v1/showtimes.json with 3097 listings.
+Appended 1265 new showings to new_showtimes.json
 
 Resolving missing movie title translations...
-Found 85 movies without original names.
+Found 89 movies without original names.
 No TMDB_API_KEY detected. Using keyless TMDB scraper and Wikidata fallbacks.
 
 Searching for: '20 Años del MET en cines - Grabado MET 26-27'
@@ -124,6 +122,10 @@ Searching for: 'Dune: Parte Dos'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Dune%3A%20Parte%20Dos)
   -> Could not resolve original name for 'Dune: Parte Dos'
 
+Searching for: 'EDUARDO MANOSTIJERAS'
+    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=EDUARDO%20MANOSTIJERAS)
+  -> Found via Wikidata: 'Edward Scissorhands'
+
 Searching for: 'EL ACTIVISTA [CINE CON ORGULLO RENOIR]'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=EL%20ACTIVISTA%20%5BCINE%20CON%20ORGULLO%20RENOIR%5D)
   -> Could not resolve original name for 'EL ACTIVISTA [CINE CON ORGULLO RENOIR]'
@@ -140,6 +142,10 @@ Searching for: 'El Activista'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=El%20Activista)
   -> Could not resolve original name for 'El Activista'
 
+Searching for: 'El día que ella volvió'
+    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=El%20d%C3%ADa%20que%20ella%20volvi%C3%B3)
+  -> Could not resolve original name for 'El día que ella volvió'
+
 Searching for: 'El precio de la red'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=El%20precio%20de%20la%20red)
   -> Could not resolve original name for 'El precio de la red'
@@ -155,10 +161,6 @@ Searching for: 'Harry Potter y La Piedra Filosofal 25th Aniv)'
 Searching for: 'Harry Potter y la Piedra Filosofal 25 Aniversario'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Harry%20Potter%20y%20la%20Piedra%20Filosofal%2025%20Aniversario)
   -> Could not resolve original name for 'Harry Potter y la Piedra Filosofal 25 Aniversario'
-
-Searching for: 'I WANT YOUR SEX'
-    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=I%20WANT%20YOUR%20SEX)
-  -> Found via Wikidata: 'I Want Your Sex'
 
 Searching for: 'KEN RUSSELL'S THE DEVILS'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=KEN%20RUSSELL%27S%20THE%20DEVILS)
@@ -232,6 +234,10 @@ Searching for: 'NMIXX 1ST WORLD TOUR <EPISODE 1: ZERO FRONTIER>'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=NMIXX%201ST%20WORLD%20TOUR%20%3CEPISODE%201%3A%20ZERO%20FRONTIER%3E)
   -> Could not resolve original name for 'NMIXX 1ST WORLD TOUR <EPISODE 1: ZERO FRONTIER>'
 
+Searching for: 'Noche de paz 2'
+    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Noche%20de%20paz%202)
+  -> Could not resolve original name for 'Noche de paz 2'
+
 Searching for: 'ORO SIN LEY: EL PESO DE LA LIBERTAD'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=ORO%20SIN%20LEY%3A%20EL%20PESO%20DE%20LA%20LIBERTAD)
   -> Could not resolve original name for 'ORO SIN LEY: EL PESO DE LA LIBERTAD'
@@ -255,6 +261,10 @@ Searching for: 'Pavarotti, live in Central Park'
 Searching for: 'Película más coloquio directo: Club Kid'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Pel%C3%ADcula%20m%C3%A1s%20coloquio%20directo%3A%20Club%20Kid)
   -> Could not resolve original name for 'Película más coloquio directo: Club Kid'
+
+Searching for: 'Película más coloquio streaming: Club Kid'
+    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Pel%C3%ADcula%20m%C3%A1s%20coloquio%20streaming%3A%20Club%20Kid)
+  -> Could not resolve original name for 'Película más coloquio streaming: Club Kid'
 
 Searching for: 'Película+coloquio: Los juegos del hambre'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Pel%C3%ADcula%2Bcoloquio%3A%20Los%20juegos%20del%20hambre)
@@ -296,6 +306,14 @@ Searching for: 'Ramayana: El nacimiento de una leyenda'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Ramayana%3A%20El%20nacimiento%20de%20una%20leyenda)
   -> Could not resolve original name for 'Ramayana: El nacimiento de una leyenda'
 
+Searching for: 'Ray Gunn'
+    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Ray%20Gunn)
+  -> Found via Wikidata: 'Ray Gunn'
+
+Searching for: 'SECRET FLASHBACK (14 Diciembre 2026)'
+    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=SECRET%20FLASHBACK)
+  -> Could not resolve original name for 'SECRET FLASHBACK (14 Diciembre 2026)'
+
 Searching for: 'SECRET FLASHBACK (16 Noviembre 2026)'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=SECRET%20FLASHBACK)
   -> Could not resolve original name for 'SECRET FLASHBACK (16 Noviembre 2026)'
@@ -335,10 +353,6 @@ Searching for: 'Stray Kids World Tour <RUN IT> LIVE VIEWING'
 Searching for: 'TIEMPO DE VICTORIA [PROYECTO VIRIDIANA]'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=TIEMPO%20DE%20VICTORIA%20%5BPROYECTO%20VIRIDIANA%5D)
   -> Could not resolve original name for 'TIEMPO DE VICTORIA [PROYECTO VIRIDIANA]'
-
-Searching for: 'TRINIDAD'
-    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=TRINIDAD)
-  -> Found via Wikidata: 'Trinidad'
 
 Searching for: 'The Fast & The Furious 25 aniversario'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=The%20Fast%20%26%20The%20Furious%2025%20aniversario)
