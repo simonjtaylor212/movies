@@ -1,4 +1,4 @@
-Starting Scraper - Local time is 2026-12-03 02:38:04 CET
+Starting Scraper - Local time is 2026-12-04 04:55:10 CET
 Scraping Cine Yelmo...
   Fetching Yelmo malaga...
 Yelmo malaga returned status code 403
@@ -10,40 +10,41 @@ Yelmo scraped: found 0 VOSE sessions.
 Warning: yelmo scraper returned 0 showings. Using fallback data.
 Recovered 278 yelmo showings from previous run.
 Scraping Cine Albéniz...
-Albéniz returned status code 404 for 2026-12-03
 Albéniz returned status code 404 for 2026-12-04
 Albéniz returned status code 404 for 2026-12-05
 Albéniz returned status code 404 for 2026-12-06
 Albéniz returned status code 404 for 2026-12-07
+Albéniz returned status code 404 for 2026-12-08
 Stopping Cine Albéniz scrape after 5 consecutive empty days.
 Cine Albéniz scraped: found 0 VOSE sessions.
 Warning: albeniz scraper returned 0 showings. Using fallback data.
 Recovered 0 albeniz showings from previous run.
 Scraping Kinépolis Granada & Nevada...
-Kinépolis Granada & Nevada: Scraped 446 VOSE sessions.
+Kinépolis Granada & Nevada: Scraped 427 VOSE sessions.
 Scraping Cines Renoir...
-Cines Renoir: Scraped 501 VOSE sessions.
+Cines Renoir: Scraped 456 VOSE sessions.
 Scraping Cines Golem...
-Cines Golem Madrid: Scraped 70 VOSE sessions.
+Cines Golem Madrid: Scraped 63 VOSE sessions.
 Scraping Cinesa (Madrid & Barcelona)...
-Cinesa: Found 41 business dates with showtimes: ['2026-12-03', '2026-12-04', '2026-12-05', '2026-12-06', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13', '2026-12-14', '2026-12-15', '2026-12-17', '2026-12-18', '2026-12-19', '2026-12-20', '2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27', '2026-12-28', '2026-12-29', '2026-12-30', '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04', '2027-01-05', '2027-01-06', '2027-01-07', '2027-01-21', '2027-02-23', '2027-03-18', '2027-04-22', '2027-05-05', '2027-05-25', '2027-06-17']
-Cinesa (Madrid & Barcelona): Scraped 1619 VOSE sessions.
+Attempting Cinesa auth token extraction via Playwright...
+Error: Could not retrieve Cinesa authentication token.
+Warning: cinesa scraper returned 0 showings. Using fallback data.
+Recovered 1619 cinesa showings from previous run.
 Scraping Ocine Serrallo...
-Ocine Serrallo: Scraped 2 sessions.
+Ocine Serrallo: Scraped 1 sessions.
 Scraping mk2 Cinesur...
-  mk2 Cinesur Miramar: found 106 sessions.
-  mk2 Cinesur El Ingenio: found 48 sessions.
+  mk2 Cinesur Miramar: found 99 sessions.
+  mk2 Cinesur El Ingenio: found 50 sessions.
   mk2 Cinesur Málaga Nostrum: found 27 sessions.
-mk2 Cinesur scraped: found 181 VOSE sessions.
+mk2 Cinesur scraped: found 176 VOSE sessions.
 original language not found for 15 movies in Cinesa chain
-original language not found for 6 movies in Cinesur chain
-original language not found for 2 movies in Golem chain
-Updated movie_title_translations.json
-Successfully generated api/v1/showtimes.json with 3097 listings.
-Appended 1265 new showings to new_showtimes.json
+original language not found for 4 movies in Cinesur chain
+original language not found for 1 movies in Golem chain
+Successfully generated api/v1/showtimes.json with 2922 listings.
+Appended 8 new showings to new_showtimes.json
 
 Resolving missing movie title translations...
-Found 89 movies without original names.
+Found 87 movies without original names.
 No TMDB_API_KEY detected. Using keyless TMDB scraper and Wikidata fallbacks.
 
 Searching for: '20 Años del MET en cines - Grabado MET 26-27'
@@ -121,10 +122,6 @@ Searching for: 'Dune Parte 2'
 Searching for: 'Dune: Parte Dos'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Dune%3A%20Parte%20Dos)
   -> Could not resolve original name for 'Dune: Parte Dos'
-
-Searching for: 'EDUARDO MANOSTIJERAS'
-    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=EDUARDO%20MANOSTIJERAS)
-  -> Found via Wikidata: 'Edward Scissorhands'
 
 Searching for: 'EL ACTIVISTA [CINE CON ORGULLO RENOIR]'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=EL%20ACTIVISTA%20%5BCINE%20CON%20ORGULLO%20RENOIR%5D)
@@ -306,10 +303,6 @@ Searching for: 'Ramayana: El nacimiento de una leyenda'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Ramayana%3A%20El%20nacimiento%20de%20una%20leyenda)
   -> Could not resolve original name for 'Ramayana: El nacimiento de una leyenda'
 
-Searching for: 'Ray Gunn'
-    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Ray%20Gunn)
-  -> Found via Wikidata: 'Ray Gunn'
-
 Searching for: 'SECRET FLASHBACK (14 Diciembre 2026)'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=SECRET%20FLASHBACK)
   -> Could not resolve original name for 'SECRET FLASHBACK (14 Diciembre 2026)'
@@ -402,4 +395,4 @@ Searching for: 'es GHOST: 2 Big To Rig'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=es%20GHOST%3A%202%20Big%20To%20Rig)
   -> Could not resolve original name for 'es GHOST: 2 Big To Rig'
 
-Successfully updated 2 translation(s) in movie_title_translations.json.
+No translations were updated.
