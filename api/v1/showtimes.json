@@ -7281,32 +7281,6 @@
   },
   {
     "cinema": "Kinépolis Madrid Diversia",
-    "date": "2026-12-09",
-    "movie": "Los juegos del hambre:Amanecer en la cose",
-    "format": "2D",
-    "language": "V.O.S.E.",
-    "original_language": "English",
-    "time": "17:30",
-    "booking_url": "https://kinepolis.es/direct-vista-redirect/137745/0/KALCO/0",
-    "projection_type": "Movie",
-    "movie_title_language": "ES",
-    "date_added": "2026-12-03 02:38:04"
-  },
-  {
-    "cinema": "Kinépolis Madrid Diversia",
-    "date": "2026-12-09",
-    "movie": "Ahora los suegros son ellos",
-    "format": "2D",
-    "language": "V.O.S.E.",
-    "original_language": "English",
-    "time": "17:00",
-    "booking_url": "https://kinepolis.es/direct-vista-redirect/137756/0/KALCO/0",
-    "projection_type": "Movie",
-    "movie_title_language": "ES",
-    "date_added": "2026-12-03 02:38:04"
-  },
-  {
-    "cinema": "Kinépolis Madrid Diversia",
     "date": "2026-12-10",
     "movie": "Los juegos del hambre:Amanecer en la cose",
     "format": "2D",
@@ -7327,19 +7301,6 @@
     "original_language": "English",
     "time": "20:45",
     "booking_url": "https://kinepolis.es/direct-vista-redirect/137780/0/KALCO/0",
-    "projection_type": "Movie",
-    "movie_title_language": "ES",
-    "date_added": "2026-12-03 02:38:04"
-  },
-  {
-    "cinema": "Kinépolis Madrid Diversia",
-    "date": "2026-12-10",
-    "movie": "Ahora los suegros son ellos",
-    "format": "2D",
-    "language": "V.O.S.E.",
-    "original_language": "English",
-    "time": "17:00",
-    "booking_url": "https://kinepolis.es/direct-vista-redirect/137786/0/KALCO/0",
     "projection_type": "Movie",
     "movie_title_language": "ES",
     "date_added": "2026-12-03 02:38:04"
@@ -8471,6 +8432,19 @@
     "original_language": "English",
     "time": "18:45",
     "booking_url": "https://kinepolis.es/direct-vista-redirect/138203/0/KALCO/0",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-03 02:38:04"
+  },
+  {
+    "cinema": "Kinépolis Madrid Diversia",
+    "date": "2026-12-09",
+    "movie": "Los juegos del hambre:Amanecer en la cose",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "English",
+    "time": "17:30",
+    "booking_url": "https://kinepolis.es/direct-vista-redirect/138205/0/KALCO/0",
     "projection_type": "Movie",
     "movie_title_language": "ES",
     "date_added": "2026-12-03 02:38:04"
