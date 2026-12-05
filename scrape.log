@@ -1,4 +1,4 @@
-Starting Scraper - Local time is 2026-12-04 23:19:29 CET
+Starting Scraper - Local time is 2026-12-05 18:45:36 CET
 Scraping Cine Yelmo...
   Fetching Yelmo malaga...
 Yelmo malaga returned status code 403
@@ -10,21 +10,21 @@ Yelmo scraped: found 0 VOSE sessions.
 Warning: yelmo scraper returned 0 showings. Using fallback data.
 Recovered 278 yelmo showings from previous run.
 Scraping Cine Albéniz...
-Albéniz returned status code 404 for 2026-12-04
 Albéniz returned status code 404 for 2026-12-05
 Albéniz returned status code 404 for 2026-12-06
 Albéniz returned status code 404 for 2026-12-07
 Albéniz returned status code 404 for 2026-12-08
+Albéniz returned status code 404 for 2026-12-09
 Stopping Cine Albéniz scrape after 5 consecutive empty days.
 Cine Albéniz scraped: found 0 VOSE sessions.
 Warning: albeniz scraper returned 0 showings. Using fallback data.
 Recovered 0 albeniz showings from previous run.
 Scraping Kinépolis Granada & Nevada...
-Kinépolis Granada & Nevada: Scraped 423 VOSE sessions.
+Kinépolis Granada & Nevada: Scraped 392 VOSE sessions.
 Scraping Cines Renoir...
-Cines Renoir: Scraped 456 VOSE sessions.
+Cines Renoir: Scraped 395 VOSE sessions.
 Scraping Cines Golem...
-Cines Golem Madrid: Scraped 54 VOSE sessions.
+Cines Golem Madrid: Scraped 50 VOSE sessions.
 Scraping Cinesa (Madrid & Barcelona)...
 Attempting Cinesa auth token extraction via Playwright...
 Error: Could not retrieve Cinesa authentication token.
@@ -33,14 +33,14 @@ Recovered 1521 cinesa showings from previous run.
 Scraping Ocine Serrallo...
 Ocine Serrallo: Scraped 1 sessions.
 Scraping mk2 Cinesur...
-  mk2 Cinesur Miramar: found 91 sessions.
-  mk2 Cinesur El Ingenio: found 46 sessions.
+  mk2 Cinesur Miramar: found 83 sessions.
+  mk2 Cinesur El Ingenio: found 44 sessions.
   mk2 Cinesur Málaga Nostrum: found 27 sessions.
-mk2 Cinesur scraped: found 164 VOSE sessions.
+mk2 Cinesur scraped: found 154 VOSE sessions.
 original language not found for 14 movies in Cinesa chain
 original language not found for 4 movies in Cinesur chain
 original language not found for 1 movies in Golem chain
-Successfully generated api/v1/showtimes.json with 2897 listings.
+Successfully generated api/v1/showtimes.json with 2705 listings.
 No new showings found.
 
 Resolving missing movie title translations...
