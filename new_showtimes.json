@@ -933099,5 +933099,57 @@
     "projection_type": "Movie",
     "movie_title_language": "ES",
     "date_added": "2026-12-04 04:55:10"
+  },
+  {
+    "cinema": "Cines Renoir Princesa",
+    "date": "2026-12-07",
+    "movie": "FATHERLAND",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "German",
+    "time": "18:00",
+    "booking_url": "https://www.pillalas.com/pase/madrid/cines-princesa/fatherland/1100367/",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-07 00:56:48"
+  },
+  {
+    "cinema": "Cines Renoir Princesa",
+    "date": "2026-12-08",
+    "movie": "FATHERLAND",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "German",
+    "time": "18:00",
+    "booking_url": "https://www.pillalas.com/pase/madrid/cines-princesa/fatherland/1100368/",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-07 00:56:48"
+  },
+  {
+    "cinema": "Cines Renoir Princesa",
+    "date": "2026-12-09",
+    "movie": "FATHERLAND",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "German",
+    "time": "18:00",
+    "booking_url": "https://www.pillalas.com/pase/madrid/cines-princesa/fatherland/1100369/",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-07 00:56:48"
+  },
+  {
+    "cinema": "Cines Renoir Princesa",
+    "date": "2026-12-10",
+    "movie": "FATHERLAND",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "German",
+    "time": "18:00",
+    "booking_url": "https://www.pillalas.com/pase/madrid/cines-princesa/fatherland/1100370/",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-07 00:56:48"
   }
 ]
