@@ -1,4 +1,4 @@
-Starting Scraper - Local time is 2026-12-10 03:26:33 CET
+Starting Scraper - Local time is 2026-12-10 18:44:35 CET
 Scraping Cine Yelmo...
   Fetching Yelmo malaga...
 Yelmo malaga returned status code 403
@@ -20,33 +20,33 @@ Cine Albéniz scraped: found 0 VOSE sessions.
 Warning: albeniz scraper returned 0 showings. Using fallback data.
 Recovered 0 albeniz showings from previous run.
 Scraping Kinépolis Granada & Nevada...
-Kinépolis Granada & Nevada: Scraped 354 VOSE sessions.
+Kinépolis Granada & Nevada: Scraped 363 VOSE sessions.
 Scraping Cines Renoir...
-Cines Renoir: Scraped 471 VOSE sessions.
+Cines Renoir: Scraped 485 VOSE sessions.
 Scraping Cines Golem...
-Cines Golem Madrid: Scraped 57 VOSE sessions.
+Cines Golem Madrid: Scraped 89 VOSE sessions.
 Scraping Cinesa (Madrid & Barcelona)...
 Attempting Cinesa auth token extraction via Playwright...
 Error: Could not retrieve Cinesa authentication token.
 Warning: cinesa scraper returned 0 showings. Using fallback data.
-Recovered 933 cinesa showings from previous run.
+Recovered 855 cinesa showings from previous run.
 Scraping Ocine Serrallo...
-Ocine Serrallo: Scraped 9 sessions.
+Ocine Serrallo: Scraped 8 sessions.
 Scraping mk2 Cinesur...
-  mk2 Cinesur Miramar: found 66 sessions.
-  mk2 Cinesur El Ingenio: found 25 sessions.
-  mk2 Cinesur Málaga Nostrum: found 25 sessions.
-mk2 Cinesur scraped: found 116 VOSE sessions.
-original language not found for 10 movies in Cinesa chain
+  mk2 Cinesur Miramar: found 63 sessions.
+  mk2 Cinesur El Ingenio: found 24 sessions.
+  mk2 Cinesur Málaga Nostrum: found 38 sessions.
+mk2 Cinesur scraped: found 125 VOSE sessions.
+original language not found for 9 movies in Cinesa chain
 original language not found for 4 movies in Cinesur chain
-original language not found for 2 movies in Golem chain
+original language not found for 3 movies in Golem chain
 original language not found for 1 movies in Ocine chain
 Updated movie_title_translations.json
-Successfully generated api/v1/showtimes.json with 2130 listings.
-Appended 214 new showings to new_showtimes.json
+Successfully generated api/v1/showtimes.json with 2193 listings.
+Appended 72 new showings to new_showtimes.json
 
 Resolving missing movie title translations...
-Found 89 movies without original names.
+Found 91 movies without original names.
 No TMDB_API_KEY detected. Using keyless TMDB scraper and Wikidata fallbacks.
 
 Searching for: '20 Años del MET en cines - Grabado MET 26-27'
@@ -100,6 +100,10 @@ Searching for: 'CUENTOS DE TOKIO [WILDER CINEMA]'
 Searching for: 'Cartas de Estado'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Cartas%20de%20Estado)
   -> Could not resolve original name for 'Cartas de Estado'
+
+Searching for: 'Charlie el superperro'
+    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Charlie%20el%20superperro)
+  -> Found via Wikidata: 'Charlie the Wonderdog'
 
 Searching for: 'Concert: Rammstein: Live in Mexico City'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Concert%3A%20Rammstein%3A%20Live%20in%20Mexico%20City)
@@ -156,6 +160,10 @@ Searching for: 'El día que ella volvió'
 Searching for: 'El precio de la red'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=El%20precio%20de%20la%20red)
   -> Could not resolve original name for 'El precio de la red'
+
+Searching for: 'Ensayos para una revolución'
+    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Ensayos%20para%20una%20revoluci%C3%B3n)
+  -> Could not resolve original name for 'Ensayos para una revolución'
 
 Searching for: 'FANNY Y ALEXANDER [WILDER CINEMA]'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=FANNY%20Y%20ALEXANDER%20%5BWILDER%20CINEMA%5D)
@@ -405,4 +413,4 @@ Searching for: 'es GHOST: 2 Big To Rig'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=es%20GHOST%3A%202%20Big%20To%20Rig)
   -> Could not resolve original name for 'es GHOST: 2 Big To Rig'
 
-No translations were updated.
+Successfully updated 1 translation(s) in movie_title_translations.json.
