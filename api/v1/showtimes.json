@@ -8360,19 +8360,6 @@
   },
   {
     "cinema": "Kinépolis Madrid Ciudad de la Imagen",
-    "date": "2026-12-18",
-    "movie": "Club Kid",
-    "format": "2D",
-    "language": "V.O.S.E.",
-    "original_language": "English",
-    "time": "16:00",
-    "booking_url": "https://kinepolis.es/direct-vista-redirect/227428/0/KMAD/0",
-    "projection_type": "Movie",
-    "movie_title_language": "ES",
-    "date_added": "2026-12-17 18:40:38"
-  },
-  {
-    "cinema": "Kinépolis Madrid Ciudad de la Imagen",
     "date": "2027-02-23",
     "movie": "Così Fan Tutte",
     "format": "2D",
@@ -8764,6 +8751,19 @@
   {
     "cinema": "Kinépolis Madrid Ciudad de la Imagen",
     "date": "2026-12-18",
+    "movie": "Club Kid",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "English",
+    "time": "16:00",
+    "booking_url": "https://kinepolis.es/direct-vista-redirect/227438/0/KMAD/0",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-17 18:40:38"
+  },
+  {
+    "cinema": "Kinépolis Madrid Ciudad de la Imagen",
+    "date": "2026-12-18",
     "movie": "Vengadores: Doomsday",
     "format": "2D",
     "language": "V.O.S.E.",
@@ -8773,6 +8773,32 @@
     "projection_type": "Movie",
     "movie_title_language": "ES",
     "date_added": "2026-12-18 04:59:41"
+  },
+  {
+    "cinema": "Kinépolis Madrid Ciudad de la Imagen",
+    "date": "2026-12-19",
+    "movie": "Talento para matar",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "English",
+    "time": "21:50",
+    "booking_url": "https://kinepolis.es/direct-vista-redirect/227353/0/KMAD/0",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-18 13:00:02"
+  },
+  {
+    "cinema": "Kinépolis Madrid Ciudad de la Imagen",
+    "date": "2026-12-20",
+    "movie": "Talento para matar",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "English",
+    "time": "21:40",
+    "booking_url": "https://kinepolis.es/direct-vista-redirect/227395/0/KMAD/0",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-18 13:00:02"
   },
   {
     "cinema": "Kinépolis Granada Nevada",
