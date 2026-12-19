@@ -961192,5 +961192,57 @@
     "projection_type": "Movie",
     "movie_title_language": "ES",
     "date_added": "2026-12-19 21:53:52"
+  },
+  {
+    "cinema": "Kinépolis Madrid Ciudad de la Imagen",
+    "date": "2026-12-20",
+    "movie": "Talento para matar",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "English",
+    "time": "22:40",
+    "booking_url": "https://kinepolis.es/direct-vista-redirect/227883/0/KMAD/0",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-20 00:43:57"
+  },
+  {
+    "cinema": "Kinépolis Madrid Ciudad de la Imagen",
+    "date": "2026-12-20",
+    "movie": "Club Kid",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "English",
+    "time": "15:15",
+    "booking_url": "https://kinepolis.es/direct-vista-redirect/227390/0/KMAD/0",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-20 00:43:57"
+  },
+  {
+    "cinema": "Kinépolis Madrid Ciudad de la Imagen",
+    "date": "2026-12-20",
+    "movie": "Wild Horse Nine",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "English",
+    "time": "16:25",
+    "booking_url": "https://kinepolis.es/direct-vista-redirect/227392/0/KMAD/0",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-20 00:43:57"
+  },
+  {
+    "cinema": "Kinépolis Madrid Ciudad de la Imagen",
+    "date": "2026-12-20",
+    "movie": "Vengadores: Doomsday",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "English",
+    "time": "21:40",
+    "booking_url": "https://kinepolis.es/direct-vista-redirect/227881/0/KMAD/0",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-20 00:43:57"
   }
 ]
