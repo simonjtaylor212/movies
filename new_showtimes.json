@@ -961153,5 +961153,31 @@
     "projection_type": "Movie",
     "movie_title_language": "ES",
     "date_added": "2026-12-19 12:31:17"
+  },
+  {
+    "cinema": "Kinépolis Madrid Ciudad de la Imagen",
+    "date": "2026-12-19",
+    "movie": "Club Kid",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "English",
+    "time": "15:50",
+    "booking_url": "https://kinepolis.es/direct-vista-redirect/227377/0/KMAD/0",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-19 17:33:13"
+  },
+  {
+    "cinema": "Kinépolis Madrid Ciudad de la Imagen",
+    "date": "2026-12-19",
+    "movie": "Wild Horse Nine",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "English",
+    "time": "16:25",
+    "booking_url": "https://kinepolis.es/direct-vista-redirect/227373/0/KMAD/0",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-19 17:33:13"
   }
 ]
