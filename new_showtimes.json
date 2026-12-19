@@ -961179,5 +961179,18 @@
     "projection_type": "Movie",
     "movie_title_language": "ES",
     "date_added": "2026-12-19 17:33:13"
+  },
+  {
+    "cinema": "Kinépolis Madrid Ciudad de la Imagen",
+    "date": "2026-12-20",
+    "movie": "Talento para matar",
+    "format": "2D",
+    "language": "V.O.S.E.",
+    "original_language": "English",
+    "time": "22:45",
+    "booking_url": "https://kinepolis.es/direct-vista-redirect/227883/0/KMAD/0",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-19 21:53:52"
   }
 ]
