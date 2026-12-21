@@ -961244,5 +961244,18 @@
     "projection_type": "Movie",
     "movie_title_language": "ES",
     "date_added": "2026-12-20 00:43:57"
+  },
+  {
+    "cinema": "mk2 Cinesur El Ingenio",
+    "date": "2026-12-22",
+    "movie": "Dune: Parte Tres",
+    "format": "2D",
+    "language": "Original con subtítulos (VOSE)",
+    "original_language": "English",
+    "time": "20:05",
+    "booking_url": "https://cine.entradas.com/cine/velez-malaga/cinesur-el-ingenio/evento/127590/dune-parte-tres?mode=widget&change=0&ref=750&forceproxy=1",
+    "projection_type": "Movie",
+    "movie_title_language": "ES",
+    "date_added": "2026-12-21 05:01:54"
   }
 ]
