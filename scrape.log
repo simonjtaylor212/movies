@@ -1,4 +1,4 @@
-Starting Scraper - Local time is 2026-12-22 06:38:52 CET
+Starting Scraper - Local time is 2026-12-22 14:30:58 CET
 Scraping Cine Yelmo...
   Fetching Yelmo malaga...
 Yelmo malaga returned status code 403
@@ -8,7 +8,7 @@ Yelmo madrid returned status code 403
 Yelmo barcelona returned status code 403
 Yelmo scraped: found 0 VOSE sessions.
 Warning: yelmo scraper returned 0 showings. Using fallback data.
-Recovered 138 yelmo showings from previous run.
+Recovered 136 yelmo showings from previous run.
 Scraping Cine Albéniz...
 Albéniz returned status code 404 for 2026-12-22
 Albéniz returned status code 404 for 2026-12-23
@@ -22,16 +22,16 @@ Recovered 0 albeniz showings from previous run.
 Scraping Kinépolis Granada & Nevada...
 Kinépolis Granada & Nevada: Scraped 246 VOSE sessions.
 Scraping Cines Renoir...
-Cines Renoir: Scraped 330 VOSE sessions.
+Cines Renoir: Scraped 562 VOSE sessions.
 Scraping Cines Golem...
 Cines Golem Madrid: Scraped 24 VOSE sessions.
 Scraping Cinesa (Madrid & Barcelona)...
 Attempting Cinesa auth token extraction via Playwright...
 Error: Could not retrieve Cinesa authentication token.
 Warning: cinesa scraper returned 0 showings. Using fallback data.
-Recovered 392 cinesa showings from previous run.
+Recovered 311 cinesa showings from previous run.
 Scraping Ocine Serrallo...
-Ocine Serrallo: Scraped 4 sessions.
+Ocine Serrallo: Scraped 7 sessions.
 Scraping mk2 Cinesur...
   mk2 Cinesur Miramar: found 26 sessions.
   mk2 Cinesur El Ingenio: found 31 sessions.
@@ -42,12 +42,11 @@ original language not found for 4 movies in Cinesur chain
 original language not found for 2 movies in Golem chain
 original language not found for 1 movies in Kinépolis chain
 original language not found for 1 movies in Ocine chain
-Updated movie_title_translations.json
-Successfully generated api/v1/showtimes.json with 1159 listings.
-Appended 208 new showings to new_showtimes.json
+Successfully generated api/v1/showtimes.json with 1394 listings.
+Appended 235 new showings to new_showtimes.json
 
 Resolving missing movie title translations...
-Found 92 movies without original names.
+Found 91 movies without original names.
 No TMDB_API_KEY detected. Using keyless TMDB scraper and Wikidata fallbacks.
 
 Searching for: '20 Años del MET en cines - Grabado MET 26-27'
@@ -342,10 +341,6 @@ Searching for: 'SECRET FLASHBACK (30 Noviembre 2026)'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=SECRET%20FLASHBACK)
   -> Could not resolve original name for 'SECRET FLASHBACK (30 Noviembre 2026)'
 
-Searching for: 'SUCEDERÁ ESTA NOCHE'
-    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=SUCEDER%C3%81%20ESTA%20NOCHE)
-  -> Found via Wikidata: 'Succederà questa notte'
-
 Searching for: 'Scrooge y los fantasmas de la Navidad'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Scrooge%20y%20los%20fantasmas%20de%20la%20Navidad)
   -> Could not resolve original name for 'Scrooge y los fantasmas de la Navidad'
@@ -418,4 +413,4 @@ Searching for: 'es GHOST: 2 Big To Rig'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=es%20GHOST%3A%202%20Big%20To%20Rig)
   -> Could not resolve original name for 'es GHOST: 2 Big To Rig'
 
-Successfully updated 1 translation(s) in movie_title_translations.json.
+No translations were updated.
