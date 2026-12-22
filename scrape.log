@@ -1,4 +1,4 @@
-Starting Scraper - Local time is 2026-12-21 15:17:30 CET
+Starting Scraper - Local time is 2026-12-22 06:38:52 CET
 Scraping Cine Yelmo...
   Fetching Yelmo malaga...
 Yelmo malaga returned status code 403
@@ -10,44 +10,44 @@ Yelmo scraped: found 0 VOSE sessions.
 Warning: yelmo scraper returned 0 showings. Using fallback data.
 Recovered 138 yelmo showings from previous run.
 Scraping Cine Albéniz...
-Albéniz returned status code 404 for 2026-12-21
 Albéniz returned status code 404 for 2026-12-22
 Albéniz returned status code 404 for 2026-12-23
 Albéniz returned status code 404 for 2026-12-24
 Albéniz returned status code 404 for 2026-12-25
+Albéniz returned status code 404 for 2026-12-26
 Stopping Cine Albéniz scrape after 5 consecutive empty days.
 Cine Albéniz scraped: found 0 VOSE sessions.
 Warning: albeniz scraper returned 0 showings. Using fallback data.
 Recovered 0 albeniz showings from previous run.
 Scraping Kinépolis Granada & Nevada...
-Kinépolis Granada & Nevada: Scraped 258 VOSE sessions.
+Kinépolis Granada & Nevada: Scraped 246 VOSE sessions.
 Scraping Cines Renoir...
-Cines Renoir: Scraped 267 VOSE sessions.
+Cines Renoir: Scraped 330 VOSE sessions.
 Scraping Cines Golem...
-Cines Golem Madrid: Scraped 36 VOSE sessions.
+Cines Golem Madrid: Scraped 24 VOSE sessions.
 Scraping Cinesa (Madrid & Barcelona)...
 Attempting Cinesa auth token extraction via Playwright...
 Error: Could not retrieve Cinesa authentication token.
 Warning: cinesa scraper returned 0 showings. Using fallback data.
 Recovered 392 cinesa showings from previous run.
 Scraping Ocine Serrallo...
-Ocine Serrallo: Scraped 5 sessions.
+Ocine Serrallo: Scraped 4 sessions.
 Scraping mk2 Cinesur...
-  mk2 Cinesur Miramar: found 35 sessions.
-  mk2 Cinesur El Ingenio: found 16 sessions.
-  mk2 Cinesur Málaga Nostrum: found 28 sessions.
-mk2 Cinesur scraped: found 79 VOSE sessions.
+  mk2 Cinesur Miramar: found 26 sessions.
+  mk2 Cinesur El Ingenio: found 31 sessions.
+  mk2 Cinesur Málaga Nostrum: found 51 sessions.
+mk2 Cinesur scraped: found 108 VOSE sessions.
 original language not found for 2 movies in Cinesa chain
 original language not found for 4 movies in Cinesur chain
 original language not found for 2 movies in Golem chain
 original language not found for 1 movies in Kinépolis chain
 original language not found for 1 movies in Ocine chain
 Updated movie_title_translations.json
-Successfully generated api/v1/showtimes.json with 1175 listings.
-Appended 7 new showings to new_showtimes.json
+Successfully generated api/v1/showtimes.json with 1159 listings.
+Appended 208 new showings to new_showtimes.json
 
 Resolving missing movie title translations...
-Found 94 movies without original names.
+Found 92 movies without original names.
 No TMDB_API_KEY detected. Using keyless TMDB scraper and Wikidata fallbacks.
 
 Searching for: '20 Años del MET en cines - Grabado MET 26-27'
@@ -234,10 +234,6 @@ Searching for: 'Los niños están bien'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Los%20ni%C3%B1os%20est%C3%A1n%20bien)
   -> Could not resolve original name for 'Los niños están bien'
 
-Searching for: 'Luces de la ciudad'
-    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Luces%20de%20la%20ciudad)
-  -> Found via Wikidata: 'City Lights'
-
 Searching for: 'MALAS CALLES [WILDER CINEMA]'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=MALAS%20CALLES%20%5BWILDER%20CINEMA%5D)
   -> Could not resolve original name for 'MALAS CALLES [WILDER CINEMA]'
@@ -281,10 +277,6 @@ Searching for: 'Película más coloquio streaming: Club Kid'
 Searching for: 'Película+coloquio: Los juegos del hambre'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Pel%C3%ADcula%2Bcoloquio%3A%20Los%20juegos%20del%20hambre)
   -> Could not resolve original name for 'Película+coloquio: Los juegos del hambre'
-
-Searching for: 'Por un puñado de dólares'
-    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Por%20un%20pu%C3%B1ado%20de%20d%C3%B3lares)
-  -> Found via Wikidata: 'Per un pugno di dollari'
 
 Searching for: 'Preestreno a ciegas 13 agosto 2026'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Preestreno%20a%20ciegas%2013%20agosto%202026)
@@ -350,6 +342,10 @@ Searching for: 'SECRET FLASHBACK (30 Noviembre 2026)'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=SECRET%20FLASHBACK)
   -> Could not resolve original name for 'SECRET FLASHBACK (30 Noviembre 2026)'
 
+Searching for: 'SUCEDERÁ ESTA NOCHE'
+    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=SUCEDER%C3%81%20ESTA%20NOCHE)
+  -> Found via Wikidata: 'Succederà questa notte'
+
 Searching for: 'Scrooge y los fantasmas de la Navidad'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Scrooge%20y%20los%20fantasmas%20de%20la%20Navidad)
   -> Could not resolve original name for 'Scrooge y los fantasmas de la Navidad'
@@ -373,10 +369,6 @@ Searching for: 'TIEMPO DE VICTORIA [PROYECTO VIRIDIANA]'
 Searching for: 'Talento para matar'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Talento%20para%20matar)
   -> Could not resolve original name for 'Talento para matar'
-
-Searching for: 'Testigo de cargo'
-    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Testigo%20de%20cargo)
-  -> Found via Wikidata: 'Witness for the Prosecution'
 
 Searching for: 'The Fast & The Furious 25 aniversario'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=The%20Fast%20%26%20The%20Furious%2025%20aniversario)
@@ -426,4 +418,4 @@ Searching for: 'es GHOST: 2 Big To Rig'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=es%20GHOST%3A%202%20Big%20To%20Rig)
   -> Could not resolve original name for 'es GHOST: 2 Big To Rig'
 
-Successfully updated 3 translation(s) in movie_title_translations.json.
+Successfully updated 1 translation(s) in movie_title_translations.json.
