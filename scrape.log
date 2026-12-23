@@ -1,4 +1,4 @@
-Starting Scraper - Local time is 2026-12-22 21:41:41 CET
+Starting Scraper - Local time is 2026-12-23 02:03:04 CET
 Scraping Cine Yelmo...
   Fetching Yelmo malaga...
 Yelmo malaga returned status code 403
@@ -10,43 +10,44 @@ Yelmo scraped: found 0 VOSE sessions.
 Warning: yelmo scraper returned 0 showings. Using fallback data.
 Recovered 136 yelmo showings from previous run.
 Scraping Cine Albéniz...
-Albéniz returned status code 404 for 2026-12-22
 Albéniz returned status code 404 for 2026-12-23
 Albéniz returned status code 404 for 2026-12-24
 Albéniz returned status code 404 for 2026-12-25
 Albéniz returned status code 404 for 2026-12-26
+Albéniz returned status code 404 for 2026-12-27
 Stopping Cine Albéniz scrape after 5 consecutive empty days.
 Cine Albéniz scraped: found 0 VOSE sessions.
 Warning: albeniz scraper returned 0 showings. Using fallback data.
 Recovered 0 albeniz showings from previous run.
 Scraping Kinépolis Granada & Nevada...
-Kinépolis Granada & Nevada: Scraped 300 VOSE sessions.
+Kinépolis Granada & Nevada: Scraped 291 VOSE sessions.
 Scraping Cines Renoir...
-Cines Renoir: Scraped 661 VOSE sessions.
+Cines Renoir: Scraped 585 VOSE sessions.
 Scraping Cines Golem...
-Cines Golem Madrid: Scraped 15 VOSE sessions.
+Cines Golem Madrid: Scraped 86 VOSE sessions.
 Scraping Cinesa (Madrid & Barcelona)...
 Attempting Cinesa auth token extraction via Playwright...
 Error: Could not retrieve Cinesa authentication token.
 Warning: cinesa scraper returned 0 showings. Using fallback data.
 Recovered 311 cinesa showings from previous run.
 Scraping Ocine Serrallo...
-Ocine Serrallo: Scraped 18 sessions.
+Ocine Serrallo: Scraped 16 sessions.
 Scraping mk2 Cinesur...
-  mk2 Cinesur Miramar: found 19 sessions.
-  mk2 Cinesur El Ingenio: found 37 sessions.
-  mk2 Cinesur Málaga Nostrum: found 52 sessions.
-mk2 Cinesur scraped: found 108 VOSE sessions.
+  mk2 Cinesur Miramar: found 17 sessions.
+  mk2 Cinesur El Ingenio: found 36 sessions.
+  mk2 Cinesur Málaga Nostrum: found 50 sessions.
+mk2 Cinesur scraped: found 103 VOSE sessions.
 original language not found for 2 movies in Cinesa chain
 original language not found for 4 movies in Cinesur chain
 original language not found for 2 movies in Golem chain
 original language not found for 1 movies in Kinépolis chain
 original language not found for 1 movies in Ocine chain
-Successfully generated api/v1/showtimes.json with 1549 listings.
-Appended 198 new showings to new_showtimes.json
+Updated movie_title_translations.json
+Successfully generated api/v1/showtimes.json with 1445 listings.
+Appended 88 new showings to new_showtimes.json
 
 Resolving missing movie title translations...
-Found 91 movies without original names.
+Found 92 movies without original names.
 No TMDB_API_KEY detected. Using keyless TMDB scraper and Wikidata fallbacks.
 
 Searching for: '20 Años del MET en cines - Grabado MET 26-27'
@@ -72,6 +73,10 @@ Searching for: 'Adolescencia,sexo y muerte en campamento Miasm'
 Searching for: 'Ahora los suegros son ellos'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Ahora%20los%20suegros%20son%20ellos)
   -> Could not resolve original name for 'Ahora los suegros son ellos'
+
+Searching for: 'Angry Birds 3: La película'
+    (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=Angry%20Birds%203%3A%20La%20pel%C3%ADcula)
+  -> Found via Wikidata: 'The Angry Birds Movie 3'
 
 Searching for: 'BTS World Tour 'Arirang' in Jakarta'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=BTS%20World%20Tour%20%27Arirang%27%20in%20Jakarta)
@@ -413,4 +418,4 @@ Searching for: 'es GHOST: 2 Big To Rig'
     (TMDB Scraper warning: 403 Client Error: Forbidden for url: https://www.themoviedb.org/search?query=es%20GHOST%3A%202%20Big%20To%20Rig)
   -> Could not resolve original name for 'es GHOST: 2 Big To Rig'
 
-No translations were updated.
+Successfully updated 1 translation(s) in movie_title_translations.json.
