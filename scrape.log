@@ -1,4 +1,4 @@
-Starting Scraper - Local time is 2026-12-25 02:04:48 CET
+Starting Scraper - Local time is 2026-12-25 10:54:57 CET
 Scraping Cine Yelmo...
   Fetching Yelmo malaga...
 Yelmo malaga returned status code 403
@@ -29,7 +29,7 @@ Scraping Cinesa (Madrid & Barcelona)...
 Attempting Cinesa auth token extraction via Playwright...
 Error: Could not retrieve Cinesa authentication token.
 Warning: cinesa scraper returned 0 showings. Using fallback data.
-Recovered 1102 cinesa showings from previous run.
+Recovered 1019 cinesa showings from previous run.
 Scraping Ocine Serrallo...
 Ocine Serrallo: Scraped 12 sessions.
 Scraping mk2 Cinesur...
@@ -37,7 +37,7 @@ Scraping mk2 Cinesur...
   mk2 Cinesur El Ingenio: found 29 sessions.
   mk2 Cinesur Málaga Nostrum: found 38 sessions.
 mk2 Cinesur scraped: found 172 VOSE sessions.
-original language not found for 7 movies in Cinesa chain
+original language not found for 6 movies in Cinesa chain
 original language not found for 21 movies in Cinesur chain
 original language not found for 1 movies in Golem chain
 original language not found for 1 movies in Kinépolis chain
