@@ -1,4 +1,4 @@
-Starting Scraper - Local time is 2026-12-26 10:27:26 CET
+Starting Scraper - Local time is 2026-12-26 18:20:39 CET
 Scraping Cine Yelmo...
   Fetching Yelmo malaga...
 Yelmo malaga returned status code 403
@@ -20,12 +20,11 @@ Cine Albéniz scraped: found 0 VOSE sessions.
 Warning: albeniz scraper returned 0 showings. Using fallback data.
 Recovered 0 albeniz showings from previous run.
 Scraping Kinépolis Granada & Nevada...
-Kinépolis Granada & Nevada: Scraped 294 VOSE sessions.
+Kinépolis Granada & Nevada: Scraped 284 VOSE sessions.
 Scraping Cines Renoir...
-Error scraping Cines Renoir Cines Renoir Plaza de España for date 2026-12-29: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-Cines Renoir: Scraped 406 VOSE sessions.
+Cines Renoir: Scraped 419 VOSE sessions.
 Scraping Cines Golem...
-Cines Golem Madrid: Scraped 65 VOSE sessions.
+Cines Golem Madrid: Scraped 60 VOSE sessions.
 Scraping Cinesa (Madrid & Barcelona)...
 Attempting Cinesa auth token extraction via Playwright...
 Error: Could not retrieve Cinesa authentication token.
@@ -34,16 +33,16 @@ Recovered 928 cinesa showings from previous run.
 Scraping Ocine Serrallo...
 Ocine Serrallo: Scraped 10 sessions.
 Scraping mk2 Cinesur...
-  mk2 Cinesur Miramar: found 95 sessions.
-  mk2 Cinesur El Ingenio: found 25 sessions.
-  mk2 Cinesur Málaga Nostrum: found 45 sessions.
-mk2 Cinesur scraped: found 165 VOSE sessions.
+  mk2 Cinesur Miramar: found 87 sessions.
+  mk2 Cinesur El Ingenio: found 21 sessions.
+  mk2 Cinesur Málaga Nostrum: found 42 sessions.
+mk2 Cinesur scraped: found 150 VOSE sessions.
 original language not found for 6 movies in Cinesa chain
 original language not found for 21 movies in Cinesur chain
 original language not found for 1 movies in Golem chain
 original language not found for 1 movies in Kinépolis chain
-Successfully generated api/v1/showtimes.json with 2000 listings.
-No new showings found.
+Successfully generated api/v1/showtimes.json with 1983 listings.
+Appended 13 new showings to new_showtimes.json
 
 Resolving missing movie title translations...
 Found 92 movies without original names.
